@@ -1,7 +1,7 @@
 # Wristglider Wiki
 
 ## Installation
-Installation must be done on the handheld device (mobile phone, tablet) that is paired with the smartwatch.
+Installation must be done on the handheld device (mobile phone, tablet) that is paired with the smartwatch. For Android Wear 2.0+ watches, one must also install the app on the watch by using the on-watch Playstore.
 
 ## Settings
 Settings are accessible on the handheld device. Changing a setting will immediately affect the behavior of the smartwatch app.
